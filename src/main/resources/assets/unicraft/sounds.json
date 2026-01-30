@@ -1,0 +1,6 @@
+{
+  "blaster.charge": { "sounds": [{ "name": "unicraft/blaster/charge", "stream": false }] },
+  "blaster.fire":   { "sounds": [{ "name": "unicraft/blaster/fire", "stream": false }] },
+  "blaster.dry":    { "sounds": [{ "name": "unicraft/blaster/dry", "stream": false }] },
+  "blaster.hit":    { "sounds": [{ "name": "unicraft/blaster/hit", "stream": false }] }
+}
